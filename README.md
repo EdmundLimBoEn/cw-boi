@@ -123,3 +123,9 @@ The browser port passes 36 Bun tests (1,060 assertions), a production build, and
 The optional Python CWformer check requires its model assets. Before the browser port, both Python engines recovered the transport smoke-test recording exactly through the former Vite API proxy and SSH forward. Earlier browser sender → AudioWorklet → RNN-T, CWformer and adaptive loopback recovered `CQ TEST 73`. Terminal/FFmpeg captured actual BlackHole audio, but its transcript is unverified. A complete live-device bridge session remains unvalidated.
 
 Model, code and recording licenses: [THIRD_PARTY.md](THIRD_PARTY.md).
+
+## License
+
+Copyright (C) 2026 Edmund Lim.
+
+cw/boi's own code is licensed under the GNU General Public License, version 3 or (at your option) any later version. See [LICENSE](LICENSE). Third-party models, code and recordings keep their own licenses, listed in [THIRD_PARTY.md](THIRD_PARTY.md).
